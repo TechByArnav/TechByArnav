@@ -57,7 +57,7 @@
 ## Tech Stack & Tools
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,react,nodejs,git,github,vscode,linux&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=python,java,js,html,css,react,nodejs,git,github,vscode&theme=dark" alt="Tech Stack Icons" />
 </div>
 
 ---

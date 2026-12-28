@@ -1,18 +1,18 @@
 <!-- Animated Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:065f46,100:10b981&height=200&section=header&text=Hi%20there,%20I'm%20Arnav%20Shukla!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20|%20AI%20|%20Quantitative%20Finance%20|%20Builder&descAlignY=60&descSize=18" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B0000,100:DC143C&height=200&section=header&text=Hi%20there,%20I'm%20Arnav%20Shukla!&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=CS%20|%20AI%20|%20Quantitative%20Finance%20|%20Builder&descAlignY=60&descSize=18" width="100%" alt="Header Banner" />
 </div>
 
 <!-- Animated Typing SVG -->
 <div align="center">
   <a href="https://github.com/TechByArnav">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=10B981&center=true&vCenter=true&width=650&lines=Freshman+at+MLWGS+(Class+of+2030);Building+AI+%26+Quantitative+Finance+Tools;2nd+Place+%40+804+Hacks+(CarbonSense);Java+Programmer+%40+FRC+Team+422;Prepping+for+USACO+%26+Shipping+DragonFocus" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF4D6D&center=true&vCenter=true&width=650&lines=Freshman+at+MLWGS+(Class+of+2030);Building+AI+%26+Quantitative+Finance+Tools;2nd+Place+%40+804+Hacks+(CarbonSense);Java+Programmer+%40+FRC+Team+422;Prepping+for+USACO+%26+Shipping+DragonFocus" alt="Typing SVG" />
   </a>
 </div>
 
 <!-- Profile Badges -->
 <div align="center">
-  <img src="https://komarev.com/ghpvc/?username=TechByArnav&label=Profile%20Views&color=10b981&style=flat-square" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=TechByArnav&label=Profile%20Views&color=DC143C&style=flat-square" alt="Profile Views" />
   <a href="https://github.com/TechByArnav?tab=followers">
     <img src="https://img.shields.io/github/followers/TechByArnav?label=Followers&style=flat-square&color=059669" alt="GitHub Followers" />
   </a>
@@ -20,7 +20,7 @@
     <img src="https://img.shields.io/badge/Focus-AI%20%7C%20Quant%20%7C%20Full--Stack-0f172a?style=flat-square&logo=github" alt="Focus" />
   </a>
   <a href="https://techbyarnav.github.io/MLWGS-Programming-Club/">
-    <img src="https://img.shields.io/badge/MLWGS-Programming%20Club-10b981?style=flat-square" alt="MLWGS Programming Club" />
+    <img src="https://img.shields.io/badge/MLWGS-Programming%20Club-DC143C?style=flat-square" alt="MLWGS Programming Club" />
   </a>
 </div>
 
@@ -110,23 +110,23 @@
 ## GitHub Stats & Analytics
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TechByArnav&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=10b981&icon_color=10b981&text_color=e2e8f0" alt="Arnav's GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechByArnav&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=10b981&text_color=e2e8f0" alt="Top Languages" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=TechByArnav&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=DC143C&icon_color=FF4D6D&text_color=C9D1D9" alt="Arnav's GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TechByArnav&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=DC143C&text_color=C9D1D9" alt="Top Languages" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=TechByArnav&theme=tokyonight&hide_border=true&background=0f172a&ring=10b981&fire=10b981&currStreakLabel=10b981&sideLabels=e2e8f0&dates=94a3b8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=TechByArnav&theme=tokyonight&hide_border=true&background=0f172a&ring=DC143C&fire=FF4D6D&currStreakLabel=DC143C&sideLabels=e2e8f0&dates=94a3b8" alt="GitHub Streak" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TechByArnav&bg_color=0f172a&color=10b981&line=10b981&point=ffffff&area=true&area_color=065f46&hide_border=true" width="100%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=TechByArnav&bg_color=0D1117&color=C9D1D9&line=DC143C&point=FF4D6D&area=true&area_color=065f46&hide_border=true" width="100%" alt="Contribution Graph" />
 </div>
 
 ---
 
 <!-- Animated Footer Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:10b981,50:065f46,100:0f172a&height=120&section=footer" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=color=0:8B0000,100:DC143C&height=120&section=footer" width="100%" alt="Footer Banner" />
 </div>
